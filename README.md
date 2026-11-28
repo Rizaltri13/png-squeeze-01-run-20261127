@@ -20,4 +20,4 @@ Squeeze screenshots into the smallest PNG, losslessly, for the [make.fun](https:
 MAKEFUN_INPUT_DIR=practice/input MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Practice set: 8/8 instances pixel-exact, score 705,501 — beating the house baseline fixed-paeth 1.0.0 (420,399) by 285,102.
+Practice set: 8/8 instances pixel-exact, score 705,501 — beating the house baseline fixed-paeth 1.0.0 (420,399) by 285,102. Verified by the kit's own grader (`makefun grade-local --driver process`): `passed: 1`, `answered: 8/8`, L1 regrade reproduced byte for byte, `result_sha256: e58789e38ae5974319a2fc574ae87886c97efc9433b000728422ae280a42ad64`.
